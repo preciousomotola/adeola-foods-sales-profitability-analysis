@@ -1,6 +1,6 @@
-Adeola Foods Sales and Profitability Analysis
+# Adeola Foods Sales and Profitability Analysis
 
-Project Overview
+## Project Overview
 
 This project analyses the sales performance and profitability of Adeola Foods & Provisions, a fictional food retail business, over a three-month period (January–March 2026).
 
@@ -8,7 +8,7 @@ The analysis focuses on product performance, revenue trends, cost of goods sold 
 
 All records used in this project are simulated for learning purposes and do not represent the financial records of a real business.
 
-Business Questions
+## Business Questions
 
 The analysis was designed to answer the following questions:
 
@@ -19,7 +19,7 @@ The analysis was designed to answer the following questions:
 5. How did recorded expenses affect the provisional operating result?
 6. What areas require management attention?
 
-Tools Used
+## Tools Used
 
 - Microsoft Excel / Google Sheets
 - Spreadsheet formulas and functions
@@ -27,21 +27,22 @@ Tools Used
 - Charts and data visualization
 - Business interpretation and reporting
 
-Workbook Structure
+## Workbook Structure
 
 The workbook contains the following sheets:
 
-Sheet| Purpose
-Start_Here| Project background, scope, and data notes
-Sales_Transactions| Transaction-level sales records
-Product Analysis| Product performance and monthly trend analysis
-Monthly Expense Analysis| Monthly breakdown of fixed and operating expenses
-Management Summary| Key financial results
-Business Insight Report| Findings, recommendations, and limitations
-Product_Catalog| Product prices and unit costs
-Monthly_Expenses| Recorded expense transactions
+| Sheet | Purpose |
+|---|---|
+| Start_Here | Project background, scope, and data notes |
+| Sales_Transactions | Transaction-level sales records |
+| Product Analysis | Product performance and monthly trend analysis |
+| Monthly Expense Analysis | Monthly breakdown of fixed and operating expenses |
+| Management Summary | Key financial results |
+| Business Insight Report | Findings, recommendations, and limitations |
+| Product_Catalog | Product prices and unit costs |
+| Monthly_Expenses | Recorded expense transactions |
 
-Analysis Performed
+## Analysis Performed
 
 - Reviewed and analysed 120 sales transactions.
 - Calculated sales revenue, cost of goods sold, and gross profit.
@@ -52,39 +53,41 @@ Analysis Performed
 - Created charts to communicate key findings.
 - Prepared business insights and management recommendations.
 
-Key Findings
+## Key Findings
 
-Overall Financial Performance
+### Overall Financial Performance
 
-Metric| Result
-Total Revenue| ₦1,755,600
-Total COGS| ₦1,408,300
-Total Gross Profit| ₦347,300
-Overall Gross Profit Margin| 19.78%
-Total Recorded Expenses| ₦264,900
-Provisional Operating Profit| ₦82,400
+| Metric | Result |
+|---|---:|
+| Total Revenue | ₦1,755,600 |
+| Total COGS | ₦1,408,300 |
+| Total Gross Profit | ₦347,300 |
+| Gross Profit Margin | 19.78% |
+| Total Recorded Expenses | ₦264,900 |
+| Provisional Operating Profit | ₦82,400 |
 
 The provisional operating profit is calculated by subtracting recorded fixed and operating expenses from gross profit. It should not be treated as a confirmed net profit because the treatment of some expenses, particularly transport and packaging, requires further verification.
 
-Product Performance
+### Product Performance
 
 - Rice generated the highest revenue at ₦892,500.
 - Rice also recorded the highest gross profit at ₦170,000.
 - Garri recorded the highest gross profit margin at 30.77%.
 - Vegetable Oil recorded the lowest gross profit margin at 15.71%.
 
-Monthly Performance
+### Monthly Performance
 
-Month| Revenue| Gross Profit
-January| ₦508,500| ₦100,950
-February| ₦549,800| ₦108,800
-March| ₦697,300| ₦137,550
+| Month | Revenue | Gross Profit |
+|---|---:|---:|
+| January | ₦508,500 | ₦100,950 |
+| February | ₦549,800 | ₦108,800 |
+| March | ₦697,300 | ₦137,550 |
 
 Revenue increased by approximately 37.13% between January and March. Gross profit increased by approximately 36.26% over the same period.
 
 However, gross profit margin declined slightly from 19.85% in January to 19.73% in March. This suggests that increasing sales did not produce an improvement in the overall gross profit margin.
 
-Business Recommendations
+## Business Recommendations
 
 1. Review supplier prices and purchasing arrangements to identify opportunities to improve product margins.
 2. Monitor products with relatively low gross profit margins, particularly Vegetable Oil.
@@ -93,7 +96,7 @@ Business Recommendations
 5. Continue monitoring monthly revenue, COGS, and gross profit.
 6. Verify the accounting treatment and completeness of recorded expenses before making final operating-profit decisions.
 
-Limitations
+## Limitations
 
 - The business and all transaction records are fictional and simulated.
 - The analysis covers only January to March 2026.
@@ -101,7 +104,7 @@ Limitations
 - The accounting treatment of transport and packaging expenses requires further verification.
 - The provisional operating result is not a confirmed net profit figure.
 
-Conclusion
+## Conclusion
 
 The analysis shows that Adeola Foods experienced consistent growth in revenue and gross profit between January and March 2026. Rice was the strongest product by revenue and gross profit, while Garri recorded the highest gross profit margin.
 
